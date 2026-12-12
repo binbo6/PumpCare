@@ -1,0 +1,26 @@
+{
+  "accuracy": 0.9654934437543133,
+  "balanced_accuracy": 0.9653033401499659,
+  "macro_f1": 0.9653015850884158,
+  "confusion_matrix": [
+    [
+      487,
+      0,
+      2
+    ],
+    [
+      0,
+      461,
+      19
+    ],
+    [
+      1,
+      28,
+      451
+    ]
+  ],
+  "n_samples": 1449,
+  "n_features": 203,
+  "n_groups": 66,
+  "group_block_size_cycles": 25
+}

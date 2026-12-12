@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+*.docx
+*.joblib
+data/
+output/deliverables/
+output/supplement/
+scripts/build_supplement_docx.py
+.idea/
+.vscode/
